@@ -19,7 +19,9 @@ The SQL queries used for data preparation, table creation, data inspection, data
 [Credit Card Customer & Transaction Analytics
 .sql](https://github.com/user-attachments/files/35563151/Credit.Card.Customer.Transaction.Analytics.1.sql)
 
-An interactive Power BI dashboard developed to monitor key performance indicators, analyse customer demographics, explore credit card transaction trends, and track weekly business performance can be found here: 
+An interactive Power BI dashboard developed to monitor key performance indicators, analyse customer demographics, explore credit card transaction trends, and track weekly business performance can be found here: Credit Card Customer & Transaction Analytics.
+
+[Credit Card Customer & Transaction Analytics Dashboard](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY/blob/main/Credit%20Card%20Customer%20%26%20Transaction%20Analytics.pbix)
 
 # Data Structure & Initial Checks
 
@@ -40,6 +42,19 @@ Overview of Findings
 
 The analysis shows that the credit card business generated approximately 57M in revenue and 8M in interest earnings, with Blue cards contributing the highest revenue. Customer analysis highlights differences in revenue contribution across demographic, income, and occupational segments, while overall customer satisfaction stands at 3.19. Weekly performance analysis shows a 28.8% revenue increase in Week 53, with 57.46% of customers activated within 30 days and 6.06% of accounts identified as delinquent.
 
+Dashboard Visualization
+
+The following three Power BI dashboard pages provide a visual overview of the analysis:
+
+1. Credit Card Customer & Transaction Analytics
+<img width="1430" height="798" alt="Screenshot 2026-11-29 204738" src="https://github.com/user-attachments/assets/9af5ea2c-5df0-457f-9a3b-2d69bc3c40b3" />
+
+2. Credit Card Customer Report
+<img width="1427" height="792" alt="Screenshot 2026-11-29 203526" src="https://github.com/user-attachments/assets/c46dd748-322d-465c-8faf-de6050702a75" />
+
+3. Weekly Report Analysis
+<img width="1057" height="785" alt="Screenshot 2026-11-29 203858" src="https://github.com/user-attachments/assets/37ce49b2-37d6-4fbe-b345-bd870d584cd7" />
+
 # Insights Deep Dive
 
 Category 1: Revenue & Financial Performance
@@ -52,8 +67,6 @@ Category 1: Revenue & Financial Performance
 
 • Quarterly Revenue Trends: Revenue remained relatively stable throughout 2023, with approximately 14M generated in each quarter. Q4 recorded the highest revenue contribution among the four quarters.
 
-Visualization: Card Category Revenue Table and Quarterly Revenue & Transaction Count Chart.
-
 Category 2: Customer Demographics & Segmentation
 
 • Gender Based Revenue: Male customers contributed approximately 31M in revenue, compared with 26M from female customers, indicating a higher revenue contribution from male customers.
@@ -64,8 +77,6 @@ Category 2: Customer Demographics & Segmentation
 
 • Occupation & Education Analysis: Businessmen contributed the highest revenue among occupational groups, at approximately 18M. Graduate customers generated the highest revenue among education groups, at approximately 23M.
 
-**Visualization:** Gender, Age Group, Salary Group, Customer Job and Education Level Charts.
-
 Category 3: Transaction & Spending Behaviour
 
 • Expenditure Type Analysis: Bills generated the highest revenue at approximately 14M, followed by Entertainment and Fuel at approximately 10M each. Grocery contributed approximately 9M, Food 8M, and Travel 6M.
@@ -74,11 +85,9 @@ Category 3: Transaction & Spending Behaviour
 
 • Payment Method Analysis: Swipe transactions generated the highest revenue, followed by Chip and Online transactions. This highlights the importance of traditional card payments in overall customer spending.
 
-- **Transaction Performance:** The dashboard reports approximately 46M in transaction volume and 667K in transaction count, providing an overview of overall credit card usage and transaction activity.
+Transaction Performance: The dashboard reports approximately 46M in transaction volume and 667K in transaction count, providing an overview of overall credit card usage and transaction activity.
 
-**Visualization:** Revenue by Expenditure Type, Quarterly Revenue & Transaction Count, and Revenue by Use Chip.
-
-# Category 4: Customer Activation & Credit Risk Analysis
+ Category 4: Customer Activation & Credit Risk Analysis
 
 • Customer Activation Rate: Approximately 57.46% of customers activated their credit cards within 30 days, while 42.54% were not activated within this period. This highlights an opportunity to improve customer onboarding and activation strategies.
 
@@ -88,17 +97,29 @@ Category 3: Transaction & Spending Behaviour
 
 • Customer Satisfaction: The overall Customer Satisfaction Score was 3.19. This provides a baseline for evaluating customer experience and identifying opportunities to improve satisfaction and retention.
 
-**Visualization:** Weekly Revenue Analysis, 30-Day Activation, Delinquent Accounts and Customer Satisfaction KPI.
-
 # Recommendations
 Based on the insights and findings above, we recommend that the Management, Finance, Marketing, and Risk Management teams consider the following actions:
 
 • Blue credit cards contributed the largest share of revenue, interest earnings, and annual fees. **Focus on retaining existing Blue card customers while exploring opportunities to increase revenue contribution from Silver, Gold, and Platinum card categories.
 
-• High-income customers and customers aged 40–50 generated the highest revenue contributions. **Develop targeted marketing campaigns and personalised credit card offerings to strengthen customer engagement and attract valuable customer segments.
+• High income customers and customers aged 40–50 generated the highest revenue contributions. **Develop targeted marketing campaigns and personalised credit card offerings to strengthen customer engagement and attract valuable customer segments.
 
 • Bills, Entertainment, and Fuel were the leading expenditure categories by revenue. **Use customer spending patterns to identify opportunities for relevant offers, cashback programmes, and merchant partnerships.
 
 • Approximately 42.54% of customers did not activate their credit cards within 30 days, while 6.06% of accounts were delinquent. **Improve customer onboarding through activation reminders and monitor delinquent accounts through regular credit risk assessments.
 
-• Weekly revenue increased by 28.8% in Week 53, while customer satisfaction averaged 3.19. **Monitor weekly revenue fluctuations and customer satisfaction trends to identify performance improvement opportunities and strengthen customer retention
+• Weekly revenue increased by 28.8% in Week 53, while customer satisfaction averaged 3.19.
+
+• Monitor weekly revenue fluctuations and customer satisfaction trends to identify performance improvement opportunities and strengthen customer retention
+
+# Tools & Technologies
+
+• SQL & PostgreSQL: Data querying and analysis.
+
+• Power BI: Dashboard development and visualization.
+
+• Power Query: Data cleaning and transformation.
+
+• DAX: Measures and KPI calculations.
+
+• CSV: Source datasets.
