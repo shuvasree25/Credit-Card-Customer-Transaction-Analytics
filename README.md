@@ -1,161 +1,104 @@
 # Credit-Card-Customer-Transaction-Analytics
-Credit card customer and transaction analytics using PostgreSQL and Power BI to analyze spending patterns, transaction activity, customer behavior, and financial KPIs.
-Project Overview:
-This project analyzes credit card customer and transaction data using PostgreSQL and Power BI to understand transaction activity, spending patterns, customer behavior, and key financial KPIs.
-The analysis covers card types, education levels, customer job categories, transaction counts, transaction amounts, and customer activity.
-PostgreSQL was used to create and store structured customer and transaction data. The database was then connected directly to Power BI, where the data was refreshed, modeled, and transformed into an interactive dashboard for analysis and reporting.
-Data Workflow:
-PostgreSQL → Create Tables → Load Data → Connect to Power BI → Refresh Data → Data Modeling → DAX → Dashboard
-Business Objective
-The objective of this project is to analyze credit card customer and transaction data to identify patterns related to:
-- Customer activity
-- Transaction volume
-- Spending behavior
-- Transaction amounts
-- Customer contribution
-- Transaction categories
-- Time-based trends
-- Key financial KPIs
-Tools and Technologies
-Tool	Purpose
-PostgreSQL
-Database creation and data storage
-SQL
-Table creation and data management
-Power BI
-Dashboard development and visualization
-DAX
-Calculated measures and KPIs
-Power Query
-Data preparation and transformation
-PostgreSQL to Power BI Workflow
-1. Prepare the Data:
-Customer and transaction datasets were prepared for analysis and loaded into PostgreSQL.
-2. Create Tables in PostgreSQL:
-Structured tables were created in PostgreSQL to organize customer and transaction information.
-3. Load Data:
-The customer and transaction datasets were loaded into the PostgreSQL database.
-4. Connect PostgreSQL to Power BI:
-The PostgreSQL database was connected directly to Power BI to import the source data.
-5. Refresh Data:
-The Power BI dataset was refreshed to load the latest available data from PostgreSQL.
-6. Data Modeling:
-Relationships between the relevant tables were established in Power BI to support analysis and reporting.
-7. DAX Measures:
-DAX was used to create calculated measures and KPIs for the dashboard.
-8. Dashboard Development:
-Interactive visualizations, KPI cards, slicers, filters, and charts were created in Power BI.
-Key KPIs:
-The dashboard focuses on important customer and transaction metrics such as:
-- Total Customers
-- Total Transactions
-- Total Transaction Amount
-- Average Transaction Amount
-- Customer Activity
-- Spending Trends
-- Transaction Trends
-- Category-level Performance
-KPI values are calculated directly from the project dataset.
-Transaction Analysis:
-The transaction analysis examines transaction volume, transaction trends, transaction methods, and card categories to understand overall credit card usage.
-Key Observations:
-- Total Transactions: Approximately 667K transactions were recorded.
-- Quarterly Trend: Transaction volume increased across the year, from approximately 163K in Q1 to 173K in Q4.
-- Q4 Performance: Q4 recorded the highest transaction count at approximately 173K.
-- Q1 Performance: Q1 recorded the lowest transaction count at approximately 163K.
-- Transaction Amount: Total transaction amount is approximately 46M.
-- Transaction Method: Swipe transactions generated the highest amount at approximately 36M, followed by Chip transactions at approximately 17M and Online transactions at approximately 4M.
-- Card Category: Blue cards contributed the highest revenue at approximately 47M, followed by Silver, Gold, and Platinum cards.
-Customer Analysis:
-The customer analysis examines customer demographics, income levels, employment, education, location, marital status, card category, and transaction behavior.
-Key Observations:
-- Total Income: Approximately 588M across customers.
-- Customer Revenue: Total revenue is approximately 57M.
-- Gender: Male customers contributed approximately 31M, while female customers contributed approximately 26M in revenue.
-- Age Group: The 40–50 age group represents the largest customer segment, contributing approximately 25M in revenue.
-- Income Group: High-income customers contributed approximately 30M, followed by medium-income customers at approximately 16M and low-income customers at approximately 11M.
-- Education: Customers with a Graduate education level contributed the highest revenue at approximately 23M, followed by High School customers at approximately 11M.
-- Customer Job: Businessmen contributed the highest revenue at approximately 17.96M, followed by Self-employed and White-collar customers.
-- Marital Status: Married customers contributed approximately 29M, compared with approximately 24M from single customers.
-- Top States: Texas, New York, and California each contributed approximately 13M in revenue.
-- Card Type: Customers were analyzed across Gold, Silver, Blue, and Platinum card categories.
-- Transaction Type: Customer activity was segmented across Swipe, Online, and Chip transaction methods.
-Weekly Report Analysis:
-The weekly report analyzes week-over-week revenue performance, customer activation, and delinquent account activity.
-Weekly Revenue Performance:
-- Week 53: Revenue increased from 9.33M to 12.02M, representing a 28.8% increase compared with the previous week.
-- Week 52: Revenue decreased from 10.70M to 9.33M, representing a 12.8% decline.
-- Week 51: Revenue increased from 10.27M to 10.70M, representing a 4.3% increase.
-- Week 50: Revenue increased from 9.80M to 10.27M, representing a 4.7% increase.
-- Highest Weekly Growth: Week 53 recorded the strongest week-over-week revenue growth at 28.8%.
-Customer Activation:
-The dashboard analyzes customer activation within 30 days.
-- 57.46% of customers/accounts were activated within 30 days.
-- 42.54% were not activated within 30 days.
-This metric provides an indication of customer engagement after account activation.
-Delinquent Accounts:
-The dashboard also analyzes delinquent accounts to monitor repayment-related activity.
-- 6.06% of accounts were classified as delinquent.
-- 93.94% of accounts were not classified as delinquent.
-This analysis can help monitor account status and identify the proportion of accounts requiring additional attention.
-Dashboard Components:
-The Power BI dashboard includes:
-- KPI Cards for Revenue, Interest, Income, Transaction Amount, and Transaction Count
-- Quarterly Revenue and Transaction Analysis
-- Customer Demographic Analysis
-- Revenue by Gender
-- Revenue by Age Group
-- Revenue by Education Level
-- Revenue by Customer Job
-- Revenue by Income Group
-- Revenue by Marital Status
-- Revenue by State
-- Revenue by Card Category
-- Revenue by Transaction Type
-- Revenue by Expenditure Type
-- Weekly Revenue Analysis
-- 30-Day Customer Activation Analysis
-- Delinquent Account Analysis
-- Interactive Filters and Slicers
-- Customer and Transaction-level Reporting
-Business Insights:
-The analysis provides the following key business insights:
-- Transaction activity increased gradually throughout the year, with Q4 recording the highest transaction volume.
-- Swipe transactions contributed the highest transaction amount among the transaction methods analyzed.
-- Blue card customers generated the highest revenue contribution among the card categories.
-- High-income customers contributed the highest revenue among the income groups.
-- Customers with a Graduate education level contributed the highest revenue among education categories.
-- Businessmen contributed the highest revenue among the customer job categories.
-- Married customers contributed a higher revenue contribution than single customers.
-- The 40–50 age group represented the highest revenue-contributing age segment.
-- Week 53 recorded the highest week-over-week revenue growth at 28.8%.
-- 57.46% of customers/accounts were activated within 30 days.
-- 6.06% of accounts were classified as delinquent.
-Overall Workflow:
-Customer & Transaction Data
-             ↓
-         PostgreSQL
-             ↓
-       Create Tables
-             ↓
-        Load Data
-             ↓
-    Connect to Power BI
-             ↓
-       Refresh Data
-             ↓
-       Data Modeling
-             ↓
-        DAX Measures
-             ↓
-    Interactive Dashboard
-Business Recommendations:
-- Monitor the high-income customer segment and evaluate its contribution to overall revenue.
-- Analyze the factors contributing to higher transaction activity through Swipe transactions.
-- Monitor 30-day customer activation rates and identify opportunities to improve customer engagement.
-- Track delinquent accounts regularly to identify changes in account repayment behavior.
-- Analyze customer segments by age, education, job, income, and card category to understand differences in spending behavior.
-- Monitor weekly revenue trends to identify significant changes in transaction and revenue performance.
-Project Purpose:
-This project demonstrates a practical PostgreSQL  to Power BI analytics workflow** for analyzing credit card customer and transaction data.
-It covers database creation, data loading, PostgreSQL connectivity, data modeling, KPI development, customer analysis, transaction analysis, and interactive Power BI dashboard reporting.
+# Project Background
+This project focuses on analysing customer demographics, credit card usage, transaction performance, and credit risk for a business operating in the financial services industry.
+
+From a Data Analyst's perspective, the objective is to evaluate customer behaviour, monitor credit card performance, identify transaction trends, and assess potential credit risks. The analysis uses customer and credit card transaction data to generate insights that can support business decisions, improve customer engagement, and strengthen portfolio management.
+
+Insights and recommendations are provided on the following key areas:
+
+• Category 1: Revenue & Financial Performance – Analysing total revenue, interest earned, annual fees, card category performance, and weekly revenue trends.
+
+• Category 2: Customer Demographics & Segmentation – Evaluating customer profiles based on age, gender, income, occupation, education, marital status, and geographic distribution.
+
+• Category 3: Transaction & Spending Behaviour – Examining transaction amounts, transaction volume, quarterly performance, expenditure types, and payment methods.
+
+• Category 4: Customer Activation & Credit Risk Analysis – Monitoring 30 day customer activation, delinquent accounts, and weekly revenue performance to identify potential business risks and improvement opportunities.
+
+The SQL queries used for data preparation, table creation, data inspection, data refresh for Power BI reporting, and analysis of key business questions can be found here: 
+
+[Credit Card Customer & Transaction Analytics
+.sql](https://github.com/user-attachments/files/35563151/Credit.Card.Customer.Transaction.Analytics.1.sql)
+
+An interactive Power BI dashboard developed to monitor key performance indicators, analyse customer demographics, explore credit card transaction trends, and track weekly business performance can be found here: 
+
+# Data Structure & Initial Checks
+
+The database consists of two main tables, cc_detail and customer_detail, containing a total of 20,586 records across both tables.
+
+A description of each table is as follows:
+
+cc_detail (10,293 records): Contains credit card information, including card category, annual fees, customer acquisition cost, credit limits, transaction amounts, transaction volume, revolving balances, interest earned, and delinquency status.
+
+customer_detail (10,293 records): Contains customer demographic and profile information, including age, gender, income, education level, marital status, occupation, location, and customer satisfaction score.
+
+Both tables share the Client_Num column, which is used to associate customer information with credit card transaction records.
+
+Initial data inspection was performed using SQL queries to examine table structures and retrieve records for further analysis.
+
+# Executive Summary
+Overview of Findings
+
+The analysis shows that the credit card business generated approximately 57M in revenue and 8M in interest earnings, with Blue cards contributing the highest revenue. Customer analysis highlights differences in revenue contribution across demographic, income, and occupational segments, while overall customer satisfaction stands at 3.19. Weekly performance analysis shows a 28.8% revenue increase in Week 53, with 57.46% of customers activated within 30 days and 6.06% of accounts identified as delinquent.
+
+# Insights Deep Dive
+
+Category 1: Revenue & Financial Performance
+
+• Blue Card Revenue Contribution: Blue credit cards generated approximately 47.19M in revenue, making them the largest revenue contributor among the four card categories. Silver, Gold, and Platinum contributed approximately 5.66M, 2.53M, and 1.14M, respectively.
+
+• Interest Earnings: Total interest earned reached approximately 7.98M. Blue cards contributed approximately 6.61M, representing the largest share of interest income.
+
+• Annual Fee Contribution: Total annual fees amounted to approximately 3.00M, with Blue cards contributing approximately 2.73M. This indicates that the Blue card category accounts for most of the annual fee revenue.
+
+• Quarterly Revenue Trends: Revenue remained relatively stable throughout 2023, with approximately 14M generated in each quarter. Q4 recorded the highest revenue contribution among the four quarters.
+
+Visualization: Card Category Revenue Table and Quarterly Revenue & Transaction Count Chart.
+
+Category 2: Customer Demographics & Segmentation
+
+• Gender Based Revenue: Male customers contributed approximately 31M in revenue, compared with 26M from female customers, indicating a higher revenue contribution from male customers.
+
+• Age Group Analysis: Customers aged 40-50 generated the highest revenue, contributing approximately 25M, followed by customers aged 50–60 with approximately 19M.
+
+• Income Based Segmentation: High income customers contributed approximately 30M in revenue, followed by medium income customers at 16M and lowincome customers at 11M. This highlights the importance of high-income customers to overall revenue.
+
+• Occupation & Education Analysis: Businessmen contributed the highest revenue among occupational groups, at approximately 18M. Graduate customers generated the highest revenue among education groups, at approximately 23M.
+
+**Visualization:** Gender, Age Group, Salary Group, Customer Job and Education Level Charts.
+
+Category 3: Transaction & Spending Behaviour
+
+• Expenditure Type Analysis: Bills generated the highest revenue at approximately 14M, followed by Entertainment and Fuel at approximately 10M each. Grocery contributed approximately 9M, Food 8M, and Travel 6M.
+
+• Quarterly Transaction Volume: Transaction volume increased from approximately 163K in Q1 to 173K in Q4. This indicates an increase in transaction activity towards the end of the year.
+
+• Payment Method Analysis: Swipe transactions generated the highest revenue, followed by Chip and Online transactions. This highlights the importance of traditional card payments in overall customer spending.
+
+- **Transaction Performance:** The dashboard reports approximately 46M in transaction volume and 667K in transaction count, providing an overview of overall credit card usage and transaction activity.
+
+**Visualization:** Revenue by Expenditure Type, Quarterly Revenue & Transaction Count, and Revenue by Use Chip.
+
+# Category 4: Customer Activation & Credit Risk Analysis
+
+• Customer Activation Rate: Approximately 57.46% of customers activated their credit cards within 30 days, while 42.54% were not activated within this period. This highlights an opportunity to improve customer onboarding and activation strategies.
+
+• Delinquent Accounts: Approximately 6.06% of accounts were classified as delinquent, compared with 93.94% non-delinquent accounts. Monitoring delinquency can help identify potential credit risks.
+
+• Weekly Revenue Performance: Week 53 generated revenue of 12,01,600 compared with 9,33,137 in Week 52, representing a 28.8% increase. Week 52 had previously recorded a 12.8% decline, showing fluctuations in weekly revenue.
+
+• Customer Satisfaction: The overall Customer Satisfaction Score was 3.19. This provides a baseline for evaluating customer experience and identifying opportunities to improve satisfaction and retention.
+
+**Visualization:** Weekly Revenue Analysis, 30-Day Activation, Delinquent Accounts and Customer Satisfaction KPI.
+
+# Recommendations
+Based on the insights and findings above, we recommend that the Management, Finance, Marketing, and Risk Management teams consider the following actions:
+
+• Blue credit cards contributed the largest share of revenue, interest earnings, and annual fees. **Focus on retaining existing Blue card customers while exploring opportunities to increase revenue contribution from Silver, Gold, and Platinum card categories.
+
+• High-income customers and customers aged 40–50 generated the highest revenue contributions. **Develop targeted marketing campaigns and personalised credit card offerings to strengthen customer engagement and attract valuable customer segments.
+
+• Bills, Entertainment, and Fuel were the leading expenditure categories by revenue. **Use customer spending patterns to identify opportunities for relevant offers, cashback programmes, and merchant partnerships.
+
+• Approximately 42.54% of customers did not activate their credit cards within 30 days, while 6.06% of accounts were delinquent. **Improve customer onboarding through activation reminders and monitor delinquent accounts through regular credit risk assessments.
+
+• Weekly revenue increased by 28.8% in Week 53, while customer satisfaction averaged 3.19. **Monitor weekly revenue fluctuations and customer satisfaction trends to identify performance improvement opportunities and strengthen customer retention
